@@ -5,18 +5,18 @@ BC monorepo 的 Vite+ 本地脚手架。
 ## 用法
 
 ```bash
-vp create @bc/create -- app apps/admin
-vp create @bc/create -- package packages/shared
+vp create bc-create -- app apps/admin
+vp create bc-create -- package packages/shared
 ```
 
 也可以省略父目录，脚手架会按模板自动补齐：
 
 ```bash
-vp create @bc/create -- app admin
-vp create @bc/create -- package shared
+vp create bc-create -- app admin
+vp create bc-create -- package shared
 ```
 
-当前仓库根配置已将 `create.defaultTemplate` 指向 `@bc/create`，因此也可以直接运行：
+当前仓库根配置已将 `create.defaultTemplate` 指向本地 `bc-create` 脚手架，因此也可以直接运行：
 
 ```bash
 vp create

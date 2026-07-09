@@ -2,12 +2,36 @@ import { defineConfig } from "vite-plus";
 
 export default defineConfig({
   create: {
-    defaultTemplate: "@bc/create",
+    defaultTemplate: "bc-create",
+    templates: [
+      {
+        name: "bc-create",
+        description: "BC monorepo package scaffold",
+        template: "@bc/create",
+      },
+    ],
   },
   staged: {
     "*": "vp check --fix",
   },
-  fmt: {},
+  fmt: {
+    printWidth: 90,
+    tabWidth: 2,
+    semi: false,
+    singleQuote: true,
+    quoteProps: "as-needed",
+    jsxSingleQuote: false,
+    trailingComma: "all",
+    bracketSpacing: true,
+    bracketSameLine: false,
+    arrowParens: "avoid",
+    singleAttributePerLine: false,
+    sortPackageJson: false,
+    sortTailwindcss: {
+      functions: ["clsx", "cn"],
+      preserveWhitespace: true,
+    },
+  },
   lint: {
     plugins: ["oxc", "typescript", "unicorn", "react", "import", "jsx-a11y", "eslint", "vitest"],
     globals: {

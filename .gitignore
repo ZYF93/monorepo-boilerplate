@@ -27,5 +27,3 @@ dist-ssr
 .workflow
 !.workflow/cookie.json
 !.workflow/localstorage.json
-
-.git.back

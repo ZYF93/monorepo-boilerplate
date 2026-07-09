@@ -2,6 +2,8 @@ import "./models";
 import "@bc/config/theme.css";
 
 import microApp from "@micro-zoe/micro-app";
+import { App, ConfigProvider as AntConfigProvider } from "antd";
+import zhCN from "antd/locale/zh_CN";
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import { createBrowserRouter, RouterProvider } from "react-router";
@@ -13,6 +15,10 @@ microApp.start();
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
-    <RouterProvider router={createBrowserRouter(routes)} />
+    <AntConfigProvider locale={zhCN}>
+      <App>
+        <RouterProvider router={createBrowserRouter(routes)} />
+      </App>
+    </AntConfigProvider>
   </StrictMode>,
 );

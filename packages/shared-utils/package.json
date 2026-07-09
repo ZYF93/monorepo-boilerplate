@@ -3,22 +3,23 @@
   "version": "0.0.0",
   "description": "Shared utility functions for BC web packages.",
   "files": [
-    "dist"
+    "src"
   ],
   "type": "module",
   "exports": {
-    "./browser": "./dist/browser.mjs",
-    "./json": "./dist/json.mjs",
-    "./option": "./dist/option.mjs",
-    "./validator": "./dist/validator.mjs",
+    "./browser": "./src/lib/browser/index.ts",
+    "./json": "./src/lib/json/index.ts",
+    "./option": "./src/lib/option/index.ts",
+    "./validator": "./src/lib/validator/index.ts",
+    "./clsx": "./src/lib/clsx/index.ts",
+    "./auth": "./src/lib/auth/index.ts",
+    "./micro-app": "./src/lib/micro-app/index.ts",
+    "./shared": "./src/shared/index.ts",
     "./package.json": "./package.json"
   },
   "scripts": {
-    "build": "vp pack",
-    "dev": "vp pack --watch",
     "test": "vp test",
-    "check": "vp check",
-    "prepublishOnly": "vp run build"
+    "check": "vp check"
   },
   "devDependencies": {
     "@bc/config": "workspace:*",
@@ -26,5 +27,10 @@
     "@typescript/native-preview": "catalog:",
     "typescript": "catalog:",
     "vite-plus": "catalog:"
+  },
+  "dependencies": {
+    "@bc/micro-app": "workspace:*",
+    "clsx": "catalog:",
+    "tailwind-merge": "catalog:"
   }
 }

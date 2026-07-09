@@ -15,7 +15,7 @@
   ],
   "type": "module",
   "scripts": {
-    "check": "tsc --noEmit --allowJs --checkJs bin/index.js",
+    "check": "tsc --noEmit --allowJs --checkJs --ignoreConfig --types node --module nodenext --moduleResolution nodenext --target es2024 --noImplicitAny false bin/index.js",
     "test": "vp run check"
   },
   "devDependencies": {

@@ -2,20 +2,25 @@ packages:
   - apps/*
   - packages/*
   - tools/*
+  - "!tools/create/templates/**"
 
 catalogMode: prefer
 
+autoInstallPeers: true
+dedupePeerDependents: true
+strictPeerDependencies: true
+
 catalog:
   "@types/node": ^24.13.1
-  "@types/react": "^19.2.17"
-  "@types/react-dom": "^19.2.3"
-  "react": "^19.2.6"
-  "react-dom": "^19.2.6"
+  "@types/react": "19.2.17"
+  "@types/react-dom": "19.2.3"
+  react: "19.2.7"
+  react-dom: "19.2.7"
   "react-router": "^7.15.1"
   typescript: ~6.0.3
-  vite: npm:@voidzero-dev/vite-plus-core@latest
-  vitest: npm:@voidzero-dev/vite-plus-test@latest
-  vite-plus: latest
+  vite: npm:@voidzero-dev/vite-plus-core@0.2.1
+  vitest: 4.1.9
+  vite-plus: 0.2.1
   zod: ^4.4.3
   "@e7w/easy-model": ^0.3.6
   "@typescript/native-preview": 7.0.0-dev.20260524.1
@@ -27,14 +32,21 @@ catalog:
   axios: ^1.16.1
   eslint-plugin-unused-imports: ^4.4.1
   eslint-plugin-simple-import-sort: ^13.0.0
-  tailwindcss: ^4.3.0
-  "@tailwindcss/vite": ^4.3.0
-  "@storybook/addon-vitest": ^10.4.1
-  "@vitest/browser-playwright": ^4.1.8
+  "@chromatic-com/storybook": 5.2.1
+  "@storybook/addon-a11y": 10.4.6
+  "@storybook/addon-docs": 10.4.6
+  "@storybook/addon-mcp": 0.6.0
+  "@storybook/addon-vitest": 10.4.6
+  "@storybook/react-vite": 10.4.6
+  storybook: 10.4.6
+  "@vitest/browser-playwright": 4.1.9
+  "@vitest/coverage-v8": 4.1.9
   playwright: ^1.60.0
   postcss: ^8.5.15
   autoprefixer: ^10.5.0
   "@tailwindcss/postcss": ^4.3.0
+  "@tailwindcss/vite": ^4.3.0
+  tailwindcss: ^4.3.0
   postcss-load-config: ^6.0.1
   "@tsdown/css": ^0.22.1
   postcss-import: ^16.1.1
@@ -42,18 +54,31 @@ catalog:
   dayjs: ^1.11.21
   decimal.js-light: ^2.5.1
   "@micro-zoe/micro-app": 1.0.0-rc.30
-  antd: ^6.4.3
+  antd: "6.4.4"
+  vite-plugin-svgr: ^5.2.0
+  clsx: ^2.1.1
+  tailwind-merge: ^3.6.0
+
 overrides:
+  valibot: ^1.4.1
   vite: "catalog:"
   vitest: "catalog:"
 peerDependencyRules:
   allowAny:
+    - "@vitest/coverage-v8"
     - vite
+    - vite-plus
     - vitest
   allowedVersions:
+    "@vitest/coverage-v8": "*"
     vite: "*"
+    vite-plus: "*"
     vitest: "*"
 minimumReleaseAgeExclude:
   - "@e7w/easy-model@0.3.6"
 allowBuilds:
+  "@swc/core": true
+  core-js: true
+  core-js-pure: true
+  es5-ext: true
   esbuild: true

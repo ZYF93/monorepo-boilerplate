@@ -6,6 +6,9 @@ import { defineConfig, mergeConfig } from "vite-plus";
 export default mergeConfig(
   config,
   defineConfig({
+    resolve: {
+      dedupe: ["react", "react-dom", "react/jsx-runtime", "react/jsx-dev-runtime"],
+    },
     plugins: [router(), env()],
   }),
 );

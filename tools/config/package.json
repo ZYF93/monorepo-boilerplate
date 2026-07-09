@@ -34,6 +34,10 @@
     "postcss": "catalog:",
     "postcss-import": "catalog:",
     "postcss-load-config": "catalog:",
+    "vite-plugin-svgr": "catalog:",
     "vitest": "catalog:"
+  },
+  "peerDependencies": {
+    "vite-plugin-svgr": "catalog:"
   }
 }

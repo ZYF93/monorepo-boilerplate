@@ -56,8 +56,8 @@ vp run @bc/components#storybook
 创建新应用或包：
 
 ```bash
-vp create @bc/create -- app apps/admin
-vp create @bc/create -- package packages/shared
+vp create bc-create -- app apps/admin
+vp create bc-create -- package packages/shared
 ```
 
-当前根配置已将默认模板指向 `@bc/create`，也可以直接运行 `vp create` 按提示创建。
+当前根配置已将默认模板指向本地 `bc-create` 脚手架，也可以直接运行 `vp create` 按提示创建。

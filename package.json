@@ -14,6 +14,7 @@
   },
   "dependencies": {
     "@bc/components": "workspace:*",
+    "@bc/shared-utils": "workspace:*",
     "antd": "catalog:",
     "tailwindcss": "catalog:"
   },
@@ -25,10 +26,12 @@
     "@types/react": "catalog:",
     "@types/react-dom": "catalog:",
     "@typescript/native-preview": "catalog:",
+    "chalk": "^5.6.2",
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.2",
     "eslint-plugin-simple-import-sort": "catalog:",
     "eslint-plugin-unused-imports": "catalog:",
+    "glob": "catalog:",
     "globals": "^17.6.0",
     "playwright": "catalog:",
     "typescript": "catalog:",

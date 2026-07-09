@@ -68,8 +68,8 @@ async function main() {
 
 function printHelp() {
   console.log(`Usage:
-  vp create @bc/create -- app apps/admin [package-name]
-  vp create @bc/create -- package packages/shared [package-name]
+  vp create bc-create -- app apps/admin [package-name]
+  vp create bc-create -- package packages/shared [package-name]
 
 Arguments:
   template      app | package
@@ -172,6 +172,7 @@ function copyDir(source, target) {
 function renameScaffoldFiles(targetDir) {
   const renameMap = {
     _gitignore: ".gitignore",
+    "vite-config.ts.tpl": "vite.config.ts",
   };
   for (const [from, to] of Object.entries(renameMap)) {
     const fromPath = path.join(targetDir, from);
