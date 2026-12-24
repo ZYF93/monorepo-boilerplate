@@ -29,7 +29,7 @@ catalog:
   chokidar: ^5.0.0
   nprogress: ^0.2.0
   "@types/nprogress": ^0.2.3
-  axios: ^1.16.1
+  axios: ^1.22.0
   eslint-plugin-unused-imports: ^4.4.1
   eslint-plugin-simple-import-sort: ^13.0.0
   "@chromatic-com/storybook": 5.2.1
