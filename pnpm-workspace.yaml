@@ -16,7 +16,7 @@ catalog:
   "@types/react-dom": "19.2.3"
   react: "19.2.7"
   react-dom: "19.2.7"
-  "react-router": "^7.15.1"
+  "react-router": "^7.18.5"
   typescript: ~6.0.3
   vite: npm:@voidzero-dev/vite-plus-core@0.2.1
   vitest: 4.1.9
@@ -25,11 +25,11 @@ catalog:
   "@e7w/easy-model": ^0.3.6
   "@typescript/native-preview": 7.0.0-dev.20260524.1
   "@rolldown/pluginutils": ^1.0.1
-  glob: ^13.0.6
+  glob: ^14.0.6
   chokidar: ^5.0.0
   nprogress: ^0.2.0
   "@types/nprogress": ^0.2.3
-  axios: ^1.16.1
+  axios: ^1.22.0
   eslint-plugin-unused-imports: ^4.4.1
   eslint-plugin-simple-import-sort: ^13.0.0
   "@chromatic-com/storybook": 5.2.1
@@ -38,11 +38,11 @@ catalog:
   "@storybook/addon-mcp": 0.6.0
   "@storybook/addon-vitest": 10.4.6
   "@storybook/react-vite": 10.4.6
-  storybook: 10.4.6
+  storybook: 10.6.2
   "@vitest/browser-playwright": 4.1.9
   "@vitest/coverage-v8": 4.1.9
   playwright: ^1.60.0
-  postcss: ^8.5.15
+  postcss: ^8.5.23
   autoprefixer: ^10.5.0
   "@tailwindcss/postcss": ^4.3.0
   "@tailwindcss/vite": ^4.3.0
